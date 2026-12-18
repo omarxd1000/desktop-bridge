@@ -1,0 +1,53 @@
+{
+  "theme": "Midnight Slate",
+  "obsidian": {
+    "vault_dir": "C:\\Users\\YourUser\\Documents\\Obsidian",
+    "vault_name": "notes",
+    "use_daily_note_for_startup": false
+  },
+  "terminal": {
+    "autostart": false,
+    "run_as_admin": false,
+    "conversation_id": "",
+    "workspace_dir": "C:\\Users\\YourUser\\Projects",
+    "tasks_file": "tasks.md",
+    "agy_exe": "",
+    "startup_prompt": ""
+  },
+  "apps": {
+    "obsidian": {
+      "label": "Obsidian",
+      "path": "C:\\Users\\YourUser\\AppData\\Local\\Programs\\Obsidian\\Obsidian.exe",
+      "process": "Obsidian.exe",
+      "accepts_url": false
+    },
+    "spotify": {
+      "label": "Spotify",
+      "path": "C:\\Users\\YourUser\\AppData\\Roaming\\Spotify\\Spotify.exe",
+      "process": "Spotify.exe",
+      "accepts_url": false
+    },
+    "edge": {
+      "label": "Microsoft Edge",
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "process": "msedge.exe",
+      "accepts_url": true
+    }
+  },
+  "modes": {
+    "study": {
+      "label": "Study",
+      "description": "Open Obsidian, close Spotify",
+      "open": ["obsidian"],
+      "close": ["spotify"],
+      "urls": []
+    },
+    "focus": {
+      "label": "Focus",
+      "description": "Close Spotify",
+      "open": [],
+      "close": ["spotify"],
+      "urls": []
+    }
+  }
+}
